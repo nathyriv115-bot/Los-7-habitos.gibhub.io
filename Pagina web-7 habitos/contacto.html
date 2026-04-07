@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacto</title>
+
+    <style>
+        header {
+            padding: 1.5rem 3rem;
+            background-color: #00264d;
+            color: #ffffff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .titu {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        nav a {
+            font-size: 18px;
+            font-family: sans-serif;
+            color: white;
+            text-decoration: none;
+            padding: 1rem;
+        }
+
+        #menu-toggle {
+            display: none;
+        }
+
+        .menu-icon {
+            font-size: 22px;
+            cursor: pointer;
+            background: #003366;
+            padding: 10px 15px;
+            border-radius: 50%;
+            color: white;
+            user-select: none;
+            margin-right: 40px;
+        }
+
+        .menu-desplegable {
+            position: fixed;
+            top: 70px;
+            right: 90px;
+            background: rgba(0, 38, 77, 0.95);
+            backdrop-filter: blur(8px);
+            border-radius: 10px;
+            padding: 15px;
+            display: none;
+            flex-direction: column;
+            z-index: 2000;
+        }
+
+        .menu-desplegable a {
+            color: white;
+            text-decoration: none;
+            margin: 8px 0;
+            font-size: 16px;
+            padding: 5px 10px;
+        }
+
+        #menu-toggle:checked + .menu-desplegable {
+            display: flex;
+        }
+
+        body {
+            font-family: sans-serif;
+            background-color: #f3f1ea;
+            margin: 0;
+            padding-top: 100px;
+        }
+
+        input, textarea {
+            border-radius: 5px;
+            padding: 1rem;
+            border: 1px solid #ccc;
+        }
+
+        form {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            width: 50%;
+            max-width: 600px;
+            margin: 0 auto;
+            border-top: 6px solid #D2691E;
+            border-bottom: 6px solid #D2691E;
+        }
+
+        button {
+            border-radius: 5px;
+            background-color: #D2691E;
+            color: white;
+            padding: 1rem;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            width: 40%;
+        }
+
+        footer {
+            background-color: #00264d;
+            padding: 2rem;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body align="center">
+
+    <header>
+        <h2 class="titu">Página principal</h2>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="Galería.html">Galería</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <label for="menu-toggle" class="menu-icon">Hábitos ☰</label>
+        <input type="checkbox" id="menu-toggle">
+
+        <div class="menu-desplegable">
+            <a href="habito1.html">Hábito 1</a>
+            <a href="habito2.html">Hábito 2</a>
+            <a href="habito3.html">Hábito 3</a>
+            <a href="habito4.html">Hábito 4</a>
+            <a href="habito5.html">Hábito 5</a>
+            <a href="habito6.html">Hábito 6</a>
+            <a href="habito7.html">Hábito 7</a>
+        </div>
+    </header>
+
+    <h1><b>Contáctanos</b></h1>
+    <h4>Cuéntanos qué te pareció el libro sobre los 7 hábitos altamente efectivos</h4>
+
+    <form action="https://formspree.io/f/xvzvlrkl" method="post">
+        <div class="nombre">
+            <label>👤 Nombre</label><br>
+            <input type="text" name="name" placeholder="¡Ingresa tu nombre aquí!" required style="width: 80%;">
+        </div>
+        <br>
+        <div class="correo">
+            <label>📧 Correo</label><br>
+            <input type="email" name="correo" placeholder="¡Ingresa tu correo aquí!" required style="width: 80%;">
+        </div>
+        <br>
+        <div class="mensaje">
+            <label>📨 Mensaje</label><br>
+            <textarea name="message" placeholder="¡Ingresa tu mensaje!" rows="5" style="width: 80%;"></textarea>
+        </div>
+        <br>
+        <button type="submit"><b>Enviar</b></button>
+    </form>
+
+    <footer>
+        <p>© 2026 . Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

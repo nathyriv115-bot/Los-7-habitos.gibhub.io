@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi Galería</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f0f4f8;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding-top: 80px;
+        }
+
+        header {
+            padding: 1.5rem 3rem;
+            background-color: #00264d;
+            color: #ffffff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .titu {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        nav a {
+            font-size: 18px;
+            color: white;
+            text-decoration: none;
+            padding: 1rem;
+        }
+
+        #menu-toggle {
+            display: none;
+        }
+
+        .menu-icon {
+            font-size: 22px;
+            cursor: pointer;
+            background: #003366;
+            padding: 10px 15px;
+            border-radius: 50%;
+            color: white;
+            user-select: none;
+            margin-right: 40px;
+        }
+
+        .menu-desplegable {
+            position: fixed;
+            top: 70px;
+            right: 90px;
+            background: rgba(0, 38, 77, 0.95);
+            backdrop-filter: blur(8px);
+            border-radius: 10px;
+            padding: 15px;
+            display: none;
+            flex-direction: column;
+            z-index: 2000;
+        }
+
+        .menu-desplegable a {
+            color: white;
+            text-decoration: none;
+            margin: 8px 0;
+            font-size: 16px;
+            padding: 5px 10px;
+        }
+
+        #menu-toggle:checked + .menu-desplegable {
+            display: flex;
+        }
+
+        .header-galeria {
+            background: orange;
+            padding: 30px;
+            text-align: center;
+            font-size: 40px;
+            font-weight: bold;
+            color: white;
+            letter-spacing: 1px;
+            margin-top: 20px;
+        }
+
+        .carrusel {
+            display: grid;
+            grid-auto-flow: column;
+            grid-auto-columns: 500px;
+            gap: 40px;
+            width: 100%;
+            padding: 40px 50px;
+            overflow-x: auto;
+            margin: auto;
+            scroll-snap-type: x mandatory;
+        }
+
+        .foto {
+            scroll-snap-align: center;
+            height: 350px;
+            border-radius: 15px;
+            border: 5px solid #ffb703;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            background: black;
+        }
+
+        .foto img, .foto video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .carrusel::-webkit-scrollbar {
+            height: 10px;
+        }
+
+        .carrusel::-webkit-scrollbar-thumb {
+            background: #005f73;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #00264d;
+            padding: 2rem;
+            color: white;
+            text-align: center;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2 class="titu">Galeria de Imagenes</h2>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="Galería.html">Galería</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <label for="menu-toggle" class="menu-icon">Hábitos ☰</label>
+        <input type="checkbox" id="menu-toggle">
+
+        <div class="menu-desplegable">
+            <a href="habito1.html">Hábito 1</a>
+            <a href="habito2.html">Hábito 2</a>
+            <a href="habito3.html">Hábito 3</a>
+            <a href="habito4.html">Hábito 4</a>
+            <a href="habito5.html">Hábito 5</a>
+            <a href="habito6.html">Hábito 6</a>
+            <a href="habito7.html">Hábito 7</a>
+        </div>
+    </header>
+
+    
+
+    <main class="carrusel">
+
+        <div class="foto">
+            <video controls>
+                <source src="vid/hab5.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        
+
+        <div class="foto">
+            <video controls>
+                <source src="vid/sinergizar.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="foto">
+            <img src="img/entender.png" alt="6">
+        </div>
+
+        <div class="foto">
+            <img src="img/ganar.png" alt="6">
+        </div>
+
+        <div class="foto">
+            <img src="img/habito7.png" alt="6">
+        </div>
+
+       
+
+        <div class="foto">
+            <img src="img/proactivo.jpg" alt="6">
+        </div>
+
+        <div class="foto">
+            <img src="img/Sierra.jpeg" alt="6">
+        </div>
+
+        <div class="foto">
+            <img src="img/sinergizar.jpg" alt="6">
+        </div>
+
+        <div class="foto">
+            <video controls>
+                <source src="vid/Habito 3 primero lo primero.mp4" type="video/mp4">
+            </video>
+        </div>
+
+       
+
+    </main>
+
+    <footer>
+        <p>© 2026 . Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

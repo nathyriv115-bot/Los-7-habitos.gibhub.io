@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #e9eff5;
+}
+
+/* encabezado */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #00264d;
+    padding: 15px 50px;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* MENÚ DESPLEGABLE */
+#menu-toggle { display: none; }
+.menu-icon {
+    font-size: 16px;
+    cursor: pointer;
+    background: #003366;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+.menu-desplegable {
+    position: absolute;
+    top: 70px;
+    right: 50px;
+    background: rgba(0, 38, 77, 0.95);
+    border-radius: 10px;
+    padding: 15px;
+    display: none;
+    flex-direction: column;
+}
+
+#menu-toggle:checked + .menu-desplegable { display: flex; }
+.menu-desplegable a { color: white; text-decoration: none; padding: 8px 10px; }
+
+/* ESTILOS INDEX */
+.hero {
+    height: 100vh;
+    background: url('img/IM1.PNG') no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+    color: white;
+}
+
+.seccion-contenido {
+    display: flex;
+    padding: 60px;
+    gap: 40px;
+}
+
+.seccion-izq { flex: 2; }
+.col-datos { flex: 1; }
+
+.grid-areas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Mantiene tus 3 columnas */
+    gap: 20px;
+}
+
+.card-area, .stat {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    line-height: 1.9; /* Interlineado solicitado */
+    margin-bottom: 15px;
+}
+
+/* contenedor */
+.container {
+    max-width: 1100px;
+    margin: 120px auto 40px;
+    padding: 0 20px;
+}
+
+/* cuadro */
+.habit-row {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    flex: 1;
+}
+
+.text-card {
+    padding: 35px;
+}
+
+.text-card p, .text-card li {
+    line-height: 1.9; /* Interlineado solicitado */
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* color del hábito */
+.border-red {
+    border-top: 10px solid #e74c3c;
+}
+
+/* habito 6 */
+.border-cyan {
+    border-top: 10px solid #2F8FA3;
+}
+
+/* tamaño */
+.image-card img, .video-card video {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+/* ejemplo */
+.ejemplo-box {
+    width: 100%;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.ejemplo-box p {
+    line-height: 1.9;
+}
+
+/* video */
+.video-section {
+    margin-top: 20px;
+}
+
+/* frase */
+.quote {
+    font-style: italic;
+    color: #00264d;
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+
+
+
+
+/* habito 1 */
+.border-blue {
+    border-top: 10px solid #2b4c7e;
+}
+
+/*  interlineado en todos los párrafos de los hábitos */
+.text-card p, .text-card li, .ejemplo-box p {
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+
+
+
+/* habito 2 */
+.border-navy {
+    border-top: 10px solid #1d3557;
+}
+
+/*  interlineado */
+.text-card p, 
+.text-card li, 
+.ejemplo-box p {
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+.text-card li strong {
+    color: #1d3557;
+}
+
+footer {
+    background-color: #00264d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
